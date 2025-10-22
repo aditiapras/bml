@@ -64,8 +64,7 @@ if not sept_test.empty:
     y_pred_rf_sept = rf.predict(sept_test)
     y_pred_xgb_sept = xgb.predict(sept_test)
 
-    print("
---- Test on September Data ---")
+    print("\n--- Test on September Data ---")
     evaluate_model(y_test_sept, y_pred_lr_sept, "Linear Regression (Sep)")
     evaluate_model(y_test_sept, y_pred_rf_sept, "Random Forest (Sep)")
     evaluate_model(y_test_sept, y_pred_xgb_sept, "XGBoost (Sep)")
@@ -93,8 +92,7 @@ if not aug_test.empty:
     y_pred_rf_aug = rf.predict(aug_test)
     y_pred_xgb_aug = xgb.predict(aug_test)
 
-    print("
---- Test on August Data ---")
+    print("\n--- Test on August Data ---")
     evaluate_model(y_test_aug, y_pred_lr_aug, "Linear Regression (Aug)")
     evaluate_model(y_test_aug, y_pred_rf_aug, "Random Forest (Aug)")
     evaluate_model(y_test_aug, y_pred_xgb_aug, "XGBoost (Aug)")
